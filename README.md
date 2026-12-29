@@ -5,7 +5,21 @@ Two small AI agents that share one core. It is a learning prototype, not a produ
 - **Reuse or Build Advisor** takes a business request, searches a catalog of shared capabilities and recommends one decision: reuse, extend, build shared, tailor, or ask for more detail.
 - **Genealogy Research Agent** tests a family claim with two agents. A researcher collects evidence for and against. A sceptic then reviews the case in a fresh conversation. Code, not the model, calculates how well each claim is proven.
 
+**Why genealogy?** I have researched my own family tree back 11 generations. The hard part is rarely finding a name. It is proving that two records describe the same person, and noticing when two sources are copies of one. That is what inspired the second agent.
+
 The catalog and the sample family are fictional.
+
+## Example
+
+> Finance wants to read fields from supplier invoices in PDF
+
+The advisor searched the catalog twice, opened the matching entry and answered (shortened):
+
+- **Decision:** reuse `doc-extract`, which already extracts fields from PDF invoices and is used by four teams.
+- **Risk:** invoices in languages other than English, Finnish or Polish are outside its limits.
+- **Open question:** are any of the invoices handwritten?
+
+In the latest run it gave the expected answer to 14 of 14 test requests. [Evaluation](#evaluation) shows what failed on the way and what was changed.
 
 ## What is shared and what is not
 
@@ -61,7 +75,11 @@ Optional: `AGENT_MODEL` changes the model, `ANTHROPIC_BASE_URL` changes the API 
 
 `genealogy/cases.json` has 4 questions about the fictional family: two separate records, two copies of one record, a namesake, and a question with no record.
 
-The genealogy agent has not been run on a live model yet.
+| Date | Model | Passed |
+|---|---|---|
+| 29 Dec 2026 | claude-sonnet-5-6, through a third-party API gateway | 3/4 |
+
+**What failed.** The question was whether Pavel was born on exactly 12 March 1896. Only the parish register gives that date. The 1912 household list only says he was 16, which fits the date but does not state it. The agent counted the list as a second proof, and the sceptic did not object, so the claim was marked `corroborated` instead of `single-source`. The written answer did say that the exact day rests on one document. The next step is to separate records that state a fact from records that only fit it. This is not fixed yet.
 
 ## Known limits
 
