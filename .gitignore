@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+runs/
+genealogy/private_notes/
+genealogy/private_cases/

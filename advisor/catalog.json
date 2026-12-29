@@ -1,0 +1,10 @@
+[
+ {"id":"doc-extract","name":"Document field extraction","status":"active","does":"Extracts fields from PDF invoices, purchase orders and delivery notes into JSON","limits":"English, Finnish and Polish only. No handwriting","used_by":4,"owner":"Finance automation"},
+ {"id":"mail-triage","name":"Email triage","status":"active","does":"Classifies incoming shared mailbox emails and routes them to a queue","limits":"Up to 30 categories. Does not send replies","used_by":5,"owner":"Service desk"},
+ {"id":"kb-answer","name":"Knowledge base answers","status":"active","does":"Answers employee questions from approved internal documents with source links","limits":"Only SharePoint sources. No personal data","used_by":6,"owner":"Knowledge management"},
+ {"id":"approval-flow","name":"Human approval step","status":"active","does":"Sends a proposed action to a person for approval and records the decision","limits":"One approver per step","used_by":7,"owner":"Platform team"},
+ {"id":"erp-read","name":"ERP read connector","status":"active","does":"Reads orders, suppliers and stock data from the ERP system","limits":"Read only. Data refreshes hourly","used_by":5,"owner":"Platform team"},
+ {"id":"meeting-notes","name":"Meeting summaries","status":"active","does":"Turns meeting transcripts into summaries with actions and owners","limits":"English only","used_by":3,"owner":"Digital workplace"},
+ {"id":"translate-v1","name":"Document translation v1","status":"retired","does":"Translates documents between English, Finnish and Polish","limits":"Retired: replaced by a vendor tool outside this catalog","used_by":0,"owner":"None"},
+ {"id":"pii-mask","name":"Personal data masking","status":"active","does":"Finds and masks names, emails and phone numbers in text before it reaches a model","limits":"Text only, not images","used_by":4,"owner":"Security"}
+]

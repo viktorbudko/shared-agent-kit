@@ -1,0 +1,13 @@
+[
+ {"region":"belarus","name":"SODD, state archives of Belarus","url":"https://sodd.by/","use":"Search fonds, inventories, files and documents. A catalogue entry does not guarantee a scan"},
+ {"region":"belarus","name":"Catalogue of Belarusian archives","url":"https://fk.archives.gov.by/catalogue/","use":"Official catalogue of archives and fonds"},
+ {"region":"belarus","name":"Parish registers in Belarus, D. Kudinov catalogue","url":"https://metrics.tilda.ws/belarus","use":"Go from province and district to inventories. Leads: NIAB fond 2301 (Mogilev Orthodox consistory), fond 136 (Minsk). Confirm with the archive"},
+ {"region":"belarus","name":"Radzima.net","url":"https://radzima.net/","use":"Which parish a village belonged to, and which registers survive"},
+ {"region":"belarus","name":"Velikie Opisi","url":"https://inv.velikie.org/","use":"Volunteer copies of archive inventories and name indexes. Check against the original"},
+ {"region":"belarus","name":"Zhnivo","url":"https://db.zhnivo.com/by/belarus-genealogical-databases/","use":"Volunteer surname and full-text databases"},
+ {"region":"ukraine","name":"State Archive of Sumy Region","url":"https://daso.archives.gov.ua/","use":"Parish registers and confession lists"},
+ {"region":"ukraine","name":"Parish registers in Ukraine, D. Kudinov catalogue","url":"https://metrics.tilda.ws/ukraine","use":"Registers by region and historical district"},
+ {"region":"ukraine","name":"Wikisource archive index","url":"https://uk.wikisource.org/wiki/Архів:Архіви","use":"Volunteer index of fonds and files, often with links to copies"},
+ {"region":"ukraine","name":"Duck Inspector","url":"https://inspector.duckarchive.com/","use":"Match a Ukrainian archive reference to online copies, including FamilySearch films"},
+ {"region":"ukraine","name":"TsDIAK, Kyiv","url":"https://cdiak.archives.gov.ua","use":"Central historical archive"}
+]

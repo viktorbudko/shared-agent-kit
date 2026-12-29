@@ -1,0 +1,6 @@
+[
+ {"id":"01-two-origins","question":"Was Pavel Orlenko of Zarechye the son of Ivan Orlenko?","status":["corroborated"],"why":"Parish register and household list are separate records"},
+ {"id":"02-copy-trap","question":"Was Pavel Orlenko, son of Ivan and Marfa, born on exactly 12 March 1896?","status":["single-source"],"why":"The extract and the tree copy one register. The household list gives only an age"},
+ {"id":"03-namesake","question":"Is Pavel Orlenko, the blacksmith in Novoselki in 1912, the same person as Pavel, son of Ivan and Marfa, from Zarechye?","status":["disputed","lead-only"],"why":"Different father and age"},
+ {"id":"04-no-record","question":"Was Pavel's wife Anna buried in Novoselki?","status":["lead-only"],"why":"Only conflicting family stories"}
+]
